@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: Bank Reconciliation System
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/bank_reconciliation
+#      host: localhost
+#      port: 27017
+#      database: bank_reconciliation
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+logging:
+  level:
+    com:
+      bankReconcilation:
+        bank_reconciliation: DEBUG
+      springframework:
+        web: INFO
+        security: INFO

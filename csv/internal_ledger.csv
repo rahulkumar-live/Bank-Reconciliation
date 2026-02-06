@@ -1,0 +1,41 @@
+invoice_id,client_name,invoice_date,due_date,amount,status
+INV-001,Quantum Logistics Ltd,2025-12-01,2025-12-15,2450.00,paid
+INV-002,Stellar Consulting Group,2025-12-02,2025-12-16,1875.50,paid
+INV-003,Apex Manufacturing Co,2025-12-03,2025-12-17,5320.00,unpaid
+INV-004,BlueSky Financial Services,2025-12-03,2025-12-17,3200.75,partially_paid
+INV-005,Nexus Healthcare Solutions,2025-12-04,2025-12-18,890.25,paid
+INV-006,Velocity Imports Ltd,2025-12-05,2025-12-19,4150.00,partially_paid
+INV-007,Urban Tech Startups,2025-12-05,2025-12-19,1650.30,paid
+INV-008,Golden Retail Partners,2025-12-06,2025-12-20,2975.00,partially_paid
+INV-009,Prime Distribution Network,2025-12-07,2025-12-21,6200.00,paid
+INV-010,Compass Legal Associates,2025-12-07,2025-12-21,1245.60,paid
+INV-011,Eclipse Manufacturing,2025-12-08,2025-12-22,3880.00,unpaid
+INV-012,Horizon Logistics Hub,2025-12-09,2025-12-23,2110.45,paid
+INV-013,Titan Building Supplies,2025-12-09,2025-12-23,4560.75,partially_paid
+INV-014,Vanguard Pharma Ltd,2025-12-10,2025-12-24,7850.00,paid
+INV-015,Zenith Capital Partners,2025-12-10,2025-12-24,2320.00,unpaid
+INV-016,Aurora Tech Solutions,2025-12-11,2025-12-25,1890.50,paid
+INV-017,Paradigm Accounting Services,2025-12-11,2025-12-25,3450.00,paid
+INV-018,Velocity Automotive,2025-12-12,2025-12-26,5675.25,partially_paid
+INV-019,Quantum Retail Group,2025-12-12,2025-12-26,2145.00,partially_paid
+INV-020,Stellar Import Export,2025-12-13,2025-12-27,3920.00,paid
+INV-021,Nexus Digital Marketing,2025-12-13,2025-12-27,1560.75,paid
+INV-022,BluePrint Construction,2025-12-14,2025-12-28,4890.00,unpaid
+INV-023,Apex Wellness Centre,2025-12-14,2025-12-28,975.50,paid
+INV-024,Compass Staffing Solutions,2025-12-15,2025-12-29,2680.25,partially_paid
+INV-025,Elite Logistics Corp,2025-12-15,2025-12-29,3450.00,paid
+INV-026,Fortuna Investment Group,2025-12-16,2025-12-30,5200.00,unpaid
+INV-027,Galaxy Services Ltd,2025-12-16,2025-12-30,1825.75,paid
+INV-028,Harmony Healthcare Systems,2025-12-17,2025-12-31,2560.00,partially_paid
+INV-029,Infinity Analytics,2025-12-17,2025-12-31,4125.50,paid
+INV-030,Janus Consulting Group,2025-12-18,2026-01-01,1950.00,unpaid
+INV-031,Kinetic Solutions,2025-12-18,2026-01-01,3675.25,paid
+INV-032,Legacy Capital Partners,2025-12-19,2026-01-02,2890.00,paid
+INV-033,Meridian Tech Ventures,2025-12-19,2026-01-02,4320.75,partially_paid
+INV-034,Nexus Premium Services,2025-12-20,2026-01-03,1680.50,paid
+INV-035,Opus Manufacturing Ltd,2025-12-20,2026-01-03,5840.00,unpaid
+INV-036,Prism Financial Group,2025-12-21,2026-01-04,2450.25,paid
+INV-037,Quantum Ventures,2025-12-21,2026-01-04,3560.75,partially_paid
+INV-038,Radiant Solutions Inc,2025-12-22,2026-01-05,1920.00,paid
+INV-039,Stellar Innovations,2025-12-22,2026-01-05,4680.50,unpaid
+INV-040,Trinity Digital Group,2025-12-23,2026-01-06,2340.00,paid
